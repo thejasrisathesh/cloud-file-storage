@@ -1,0 +1,170 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f1f5f9;
+    color: #333;
+}
+
+.topbar {
+    background: #172554;
+    color: white;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logout {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+.dashboard {
+    max-width: 1000px;
+    margin: 35px auto;
+    padding: 20px;
+}
+
+.dashboard h1 {
+    color: #172554;
+    margin-bottom: 10px;
+}
+
+.stats {
+    margin-top: 25px;
+}
+
+.stat-card,
+.storage-card,
+.upload-box,
+.files-box {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.stat-card h2 {
+    color: #2563eb;
+    font-size: 30px;
+    margin-top: 10px;
+}
+
+.storage-card h2 {
+    margin: 15px 0;
+    color: #2563eb;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 15px;
+    background: #e2e8f0;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+#storageProgress {
+    width: 0%;
+    height: 100%;
+    background: #2563eb;
+    transition: width 0.4s;
+}
+
+#remainingStorage {
+    margin-top: 10px;
+    color: #64748b;
+}
+
+.upload-box h2,
+.files-box h2 {
+    margin-bottom: 20px;
+}
+
+input[type="file"],
+#searchInput {
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    width: 100%;
+}
+
+button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+#fileList {
+    list-style: none;
+}
+
+#fileList li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 15px;
+    border-bottom: 1px solid #e2e8f0;
+    flex-wrap: wrap;
+}
+
+#fileList a {
+    color: #2563eb;
+    text-decoration: none;
+}
+
+.delete-btn {
+    background: #dc2626;
+}
+
+.delete-btn:hover {
+    background: #b91c1c;
+}
+
+.success-message {
+    color: green;
+    margin-top: 12px;
+}
+
+.error-message {
+    color: red;
+    margin-top: 12px;
+}
+
+.uploading {
+    color: #2563eb;
+    margin-top: 12px;
+}
+.profile-card {
+    background: white;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.profile-card h3 {
+    color: #172554;
+    margin-bottom: 12px;
+}
+
+.profile-card p {
+    margin: 8px 0;
+    color: #475569;
+}

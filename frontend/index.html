@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cloud File Storage Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="topbar">
+        <h2>Cloud Storage</h2>
+
+        <div>
+            <span id="username">Welcome!</span>
+            <a href="/logout" class="logout">Logout</a>
+        </div>
+    </header>
+
+    <main class="dashboard">
+
+        <h1>My Dashboard</h1>
+        <p>Manage your files securely in one place.</p>
+
+        <!-- Profile -->
+        <section class="profile-card">
+            <h3>My Profile</h3>
+
+            <label>Username</label>
+            <input type="text" id="profileUsername">
+
+            <label>Email ID</label>
+            <input type="email" id="profileEmail">
+
+            <button type="button" onclick="updateProfile()">
+                Update Profile
+            </button>
+
+            <p id="profileMessage"></p>
+        </section>
+
+        <!-- Change Password -->
+        <section class="profile-card">
+            <h3>Change Password</h3>
+
+            <label>Current Password</label>
+            <input type="password" id="currentPassword"
+                   placeholder="Enter current password">
+
+            <label>New Password</label>
+            <input type="password" id="newPassword"
+                   placeholder="Enter new password">
+
+            <label>Confirm New Password</label>
+            <input type="password" id="confirmPassword"
+                   placeholder="Confirm new password">
+
+            <button type="button" onclick="changePassword()">
+                Change Password
+            </button>
+
+            <p id="passwordMessage"></p>
+        </section>
+
+        <!-- Total Files -->
+        <section class="stats">
+            <div class="stat-card">
+                <h3>Total Files</h3>
+                <h2 id="fileCount">0</h2>
+            </div>
+        </section>
+
+        <!-- Storage Usage -->
+        <section class="storage-card">
+            <h3>Storage Usage</h3>
+            <h2 id="storageText">Loading...</h2>
+
+            <div class="progress-bar">
+                <div id="storageProgress"></div>
+            </div>
+
+            <p id="remainingStorage"></p>
+        </section>
+
+        <!-- Upload File -->
+        <section class="upload-box">
+            <h2>Upload Your File</h2>
+
+            <form id="uploadForm" enctype="multipart/form-data">
+                <input type="file" name="file" required>
+                <button type="submit">Upload File</button>
+            </form>
+
+            <p id="uploadMessage"></p>
+        </section>
+
+        <!-- Uploaded Files -->
+        <section class="files-box">
+            <h2>My Uploaded Files</h2>
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search your files..."
+            >
+
+            <ul id="fileList"></ul>
+        </section>
+
+    </main>
+
+</body>
+</html>
